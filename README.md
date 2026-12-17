@@ -1,6 +1,6 @@
 # AWS Lab Reference
 
-[AWS_Labs_Reference_Lambda_Updated.docx](AWS_Labs_Reference_Lambda_Updated.docx) is a screenshot guide for AWS hands-on learners. It explains what each console or CloudShell capture demonstrates and maps the figure to the related exercise and step.
+[AWS_Labs_Reference_Lambda_Updated.docx](AWS_Labs_Reference_.docx) is a screenshot guide for AWS hands-on learners. It explains what each console or CloudShell capture demonstrates and maps the figure to the related exercise and step.
 
 ## What the guide covers
 
